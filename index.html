@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#080808">
+  <title>SHAN FF SENSI TOOL | Custom Free Fire Sensitivity</title>
+  <meta name="description" content="Find and copy custom Free Fire sensitivity settings for Samsung, Xiaomi, Redmi, Infinix and Tecno phones.">
+  <meta name="robots" content="index,follow">
+  <link rel="canonical" href="https://YOUR-USERNAME.github.io/SHAN-FF-SENSI-TOOL/">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+  <script src="phones.js" defer></script>
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+  <header class="topbar">
+    <a class="brand" href="#" aria-label="SHAN FF SENSI TOOL home">
+      <span class="brand-mark">S</span>
+      <span><b>SHAN FF</b><small>SENSI TOOL</small></span>
+    </a>
+    <button class="admin-toggle" id="adminToggle" type="button">ADMIN PANEL <span>↗</span></button>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <div class="eyebrow"><i></i> CUSTOM SENSITIVITY DATABASE</div>
+      <h1>FIND YOUR<br><span>PERFECT SENSI.</span></h1>
+      <p>Select your phone and view custom settings. Copy the values and try them in-game.</p>
+      <div class="hero-tags"><span>FREE TOOL</span><span>PHONE BASED</span><span>INSTANT COPY</span></div>
+    </section>
+
+    <section class="tool-card" aria-labelledby="finderTitle">
+      <div class="section-heading">
+        <div><span class="kicker">DEVICE CONFIGURATION</span><h2 id="finderTitle">Find your sensitivity</h2></div>
+        <span class="live-pill"><i></i> READY</span>
+      </div>
+      <label for="brandSelect">PHONE BRAND</label>
+      <select id="brandSelect">
+        <option value="">Choose a brand</option>
+        <option>Samsung</option><option>Xiaomi</option><option>Redmi</option><option>Infinix</option><option>Tecno</option>
+      </select>
+      <label for="modelSelect">PHONE MODEL</label>
+      <select id="modelSelect" disabled><option value="">Choose a brand first</option></select>
+      <div id="emptyState" class="empty-state"> <span class="crosshair">⌖</span><b>Your settings will appear here</b><small>Select your phone brand and model to continue.</small></div>
+      <div id="result" class="result hidden">
+        <div class="device-line"><div><span class="kicker">SELECTED DEVICE</span><h3 id="deviceName">—</h3></div><span class="custom-label">CUSTOM PROFILE</span></div>
+        <div id="settingsGrid" class="settings-grid"></div>
+        <div class="result-actions">
+          <button id="copyAll" class="button button-primary" type="button">COPY ALL SETTINGS <span>▣</span></button>
+          <button id="copyLink" class="button button-secondary" type="button">COPY PAGE LINK</button>
+        </div>
+        <p class="hint">Settings are user-submitted starting points, not guaranteed “best” values. Adjust them to your device and play style.</p>
+      </div>
+    </section>
+
+    <section class="info-grid">
+      <article class="info-card"><span class="info-icon">01</span><h3>Select device</h3><p>Choose a supported phone brand and model.</p></article>
+      <article class="info-card"><span class="info-icon">02</span><h3>View settings</h3><p>See the saved sensitivity values for that model.</p></article>
+      <article class="info-card"><span class="info-icon">03</span><h3>Copy & try</h3><p>Copy the values and enter them in your game settings.</p></article>
+    </section>
+
+    <section class="disclaimer">
+      <b>IMPORTANT</b>
+      <p>This is an independent fan-made settings directory. It is not affiliated with or endorsed by Garena or Free Fire. It does not modify the game, access game files, or guarantee gameplay results.</p>
+    </section>
+  </main>
+
+  <footer><span>© <span id="year"></span> SHAN FF SENSI TOOL</span><span>BUILT FOR THE COMMUNITY <b>♥</b></span></footer>
+
+  <div class="modal-backdrop hidden" id="adminModal" role="dialog" aria-modal="true" aria-labelledby="adminTitle">
+    <section class="admin-panel">
+      <div class="admin-head"><div><span class="kicker">LOCAL EDITOR</span><h2 id="adminTitle">Admin panel</h2></div><button id="closeAdmin" class="close-button" aria-label="Close admin panel">×</button></div>
+      <div class="notice"><b>Important:</b> Changes saved here stay in this browser only. To publish settings for everyone, edit <code>phones.js</code> and upload the updated file to GitHub Pages.</div>
+      <label for="adminBrand">PHONE BRAND</label>
+      <select id="adminBrand"><option>Samsung</option><option>Xiaomi</option><option>Redmi</option><option>Infinix</option><option>Tecno</option></select>
+      <label for="adminModel">PHONE MODEL</label>
+      <input id="adminModel" placeholder="e.g. Infinix Note 60" maxlength="50">
+      <div class="admin-values" id="adminValues"></div>
+      <button id="saveProfile" class="button button-primary full-width">SAVE ON THIS DEVICE</button>
+      <button id="resetLocal" class="button button-secondary full-width">RESET LOCAL CHANGES</button>
+      <p id="adminMessage" class="admin-message" aria-live="polite"></p>
+    </section>
+  </div>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
