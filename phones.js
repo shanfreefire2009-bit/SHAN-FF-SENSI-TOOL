@@ -21,5 +21,14 @@ window.DEFAULT_PROFILES = {
   "Tecno": {
     "Spark 20": {"General":160,"Red Dot":150,"2x Scope":145,"4x Scope":135,"Sniper Scope":90,"Free Look":120},
     "Pova 6": {"General":160,"Red Dot":150,"2x Scope":145,"4x Scope":135,"Sniper Scope":90,"Free Look":120}
+  },
+  "Apple": {
+    "iPhone 11": {"General":160,"Red Dot":150,"2x Scope":145,"4x Scope":135,"Sniper Scope":90,"Free Look":120},
+    "iPhone 12": {"General":160,"Red Dot":150,"2x Scope":145,"4x Scope":135,"Sniper Scope":90,"Free Look":120},
+    "iPhone 13": {"General":160,"Red Dot":150,"2x Scope":145,"4x Scope":135,"Sniper Scope":90,"Free Look":120},
+    "iPhone 14": {"General":160,"Red Dot":150,"2x Scope":145,"4x Scope":135,"Sniper Scope":90,"Free Look":120},
+    "iPhone 15": {"General":160,"Red Dot":150,"2x Scope":145,"4x Scope":135,"Sniper Scope":90,"Free Look":120},
+    "iPhone 16": {"General":160,"Red Dot":150,"2x Scope":145,"4x Scope":135,"Sniper Scope":90,"Free Look":120},
+    "iPhone 17": {"General":160,"Red Dot":150,"2x Scope":145,"4x Scope":135,"Sniper Scope":90,"Free Look":120}
   }
 };

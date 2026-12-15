@@ -36,11 +36,16 @@
         <div><span class="kicker">DEVICE CONFIGURATION</span><h2 id="finderTitle">Find your sensitivity</h2></div>
         <span class="live-pill"><i></i> READY</span>
       </div>
-      <label for="brandSelect">PHONE BRAND</label>
-      <select id="brandSelect">
-        <option value="">Choose a brand</option>
-        <option>Samsung</option><option>Xiaomi</option><option>Redmi</option><option>Infinix</option><option>Tecno</option>
+      <label for="deviceTypeSelect">DEVICE TYPE</label>
+      <select id="deviceTypeSelect">
+        <option value="">Choose device type</option>
+        <option value="Android">Android</option>
+        <option value="iPhone">iPhone</option>
       </select>
+      <div id="brandWrap">
+        <label for="brandSelect">PHONE BRAND</label>
+        <select id="brandSelect" disabled><option value="">Choose device type first</option></select>
+      </div>
       <label for="modelSelect">PHONE MODEL</label>
       <select id="modelSelect" disabled><option value="">Choose a brand first</option></select>
       <div id="emptyState" class="empty-state"> <span class="crosshair">⌖</span><b>Your settings will appear here</b><small>Select your phone brand and model to continue.</small></div>
@@ -74,7 +79,7 @@
       <div class="admin-head"><div><span class="kicker">LOCAL EDITOR</span><h2 id="adminTitle">Admin panel</h2></div><button id="closeAdmin" class="close-button" aria-label="Close admin panel">×</button></div>
       <div class="notice"><b>Important:</b> Changes saved here stay in this browser only. To publish settings for everyone, edit <code>phones.js</code> and upload the updated file to GitHub Pages.</div>
       <label for="adminBrand">PHONE BRAND</label>
-      <select id="adminBrand"><option>Samsung</option><option>Xiaomi</option><option>Redmi</option><option>Infinix</option><option>Tecno</option></select>
+      <select id="adminBrand"><option>Samsung</option><option>Xiaomi</option><option>Redmi</option><option>Infinix</option><option>Tecno</option><option>Apple</option></select>
       <label for="adminModel">PHONE MODEL</label>
       <input id="adminModel" placeholder="e.g. Infinix Note 60" maxlength="50">
       <div class="admin-values" id="adminValues"></div>
