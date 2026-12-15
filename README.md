@@ -1,4 +1,4 @@
-# SHAN FF SENSI TOOL
+# SHAN FF SENSI TOOL SL
 
 A responsive, static website for browsing and copying custom Free Fire sensitivity profiles.
 
